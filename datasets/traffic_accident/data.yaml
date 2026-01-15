@@ -1,0 +1,5 @@
+names:
+  0: accident
+path: C:\Users\ASUS\OneDrive\Desktop\YOLO\datasets\traffic_accident
+train: images/train
+val: images/val
